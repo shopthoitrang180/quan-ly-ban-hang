@@ -1,7 +1,7 @@
 // =========================================================================
 // CẤU HÌNH BẮT BUỘC: Dán 2 thông tin của dự án mới vào đây
-const API_URL = "DAN_LINK_WEB_APP_APPS_SCRIPT_MOI_VAO_DAY";
-const GOOGLE_CLIENT_ID = "DAN_GOOGLE_CLIENT_ID_VAO_DAY";
+const API_URL = "https://script.google.com/macros/s/AKfycbxONqHExXqQb8qeVR2Vq0fh5Ako2yLYBlej55BiJDMhOLYO_VsxDJy2vDukE1HQG0gX/exec";
+const GOOGLE_CLIENT_ID = "128129667417-2f2ik3u6vbjci2imm790phq8qmgsudh7.apps.googleusercontent.com";
 // =========================================================================
 
 // CẤU HÌNH THƯƠNG HIỆU & VIETQR (Dễ dàng sửa 1 chỗ khi chuyển giao)
